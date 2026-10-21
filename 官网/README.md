@@ -1,5 +1,7 @@
 # Blocky 官网
 
+2026-10-21：当前源码中的项目许可副本与首页、FAQ、页脚中英文许可文案已同步为 MIT，仅适用于 Blocky 原创软件，第三方许可保持。本次未部署 Sites 或 GitHub Pages，也未重建安装包；下方带日期的发布记录继续描述其原始历史产物。
+
 公开地址：[blocky.donk55666.chatgpt.site](https://blocky.donk55666.chatgpt.site)
 
 GitHub Pages 副本：[q2955161835-debug.github.io/Blocky-AI/](https://q2955161835-debug.github.io/Blocky-AI/)。2026-10-12当前两站共用54份公开资源，已添加首页/页脚个人GitHub仓库与中英非商用许可入口、LICENSE/NOTICE和0.8.0-beta.2下载。Pages发布提交`2422515d7f704b83c7065a79896de87c7d5434a5`，55托管文件含空.nojekyll，54资源线上raw SHA一致；Sites版本23/source`55d9605a95b3f4638b8dfc50f59379284d588792`已原生succeeded/public，52raw一致、两HTML精确剥除Cloudflare注入后SHA一致。首轮副本来源保留在GitHub-Pages证据/；当前验收与发行回执位于根目录`doc/验收/任务/验收-2026-10-12-公开仓库许可双站与最新版安装包.md`及`doc/开发/2026-10-12-公开仓库与双站发行回执.json`。gh-pages长期托管，不合并为产品源码或删除；相对路径继续支持/Blocky-AI/。
