@@ -20,6 +20,8 @@
   </p>
 </div>
 
+**[源码公开 · 非商用许可](#license)** · [申请商业授权](mailto:q2955161835@gmail.com)
+
 **Blocky Studio** 是面向普通创作者、AI Agent 开发者和学校教育的桌面软件。它将模型、提示词、知识检索、记忆、工具调用、控制流和权限组合成可以展开、检查与修改的能力积木，让智能体的结构和运行过程都能被看见。
 
 创作画布采用 **Scratch 风格的嵌套积木语言**。你可以手动拼搭，也可以用自然语言让构建助手修改项目，再在画布上检查结构、撤销修改、观察运行轨迹。桌面界面与命令行共享项目格式、编译器、运行内核和本机存储，便于人和编程 Agent 协作。
@@ -276,7 +278,7 @@ Blocky-AI/
 - [查看和提交 Pull Request](https://github.com/q2955161835-debug/Blocky-AI/pulls)
 - [阅读项目执行规则](AGENTS.md)
 
-原创代码的使用、修改和再分发遵循 [MIT 许可证](LICENSE)；第三方材料保留各自许可证。
+修改或分发 Blocky 原创代码时，请遵守 [PolyForm 非商用许可证](LICENSE) 并保留所需声明。
 
 <a id="faq"></a>
 ## 常见问题
@@ -308,11 +310,13 @@ Blocky-AI/
 <a id="license"></a>
 ## 使用许可与第三方许可证
 
-Blocky 原创软件采用 [MIT 许可证](LICENSE)，允许商业使用、修改、分发和再许可，但须保留版权声明与许可声明。软件按“原样”提供，不附带保证，完整条款以 [LICENSE](LICENSE) 为准。版权声明保留为 `Copyright (c) 2026 Blocky contributors`。
+Blocky 在此版本中以 [PolyForm Noncommercial 1.0.0](LICENSE) 提供原创软件源码。你可以为个人学习、非商业研究和兴趣项目使用、修改和分享代码。分发时请附上许可证全文或链接，并保留 [NOTICE](NOTICE) 中以 `Required Notice:` 开头的声明。
 
-第三方软件、模型和资产继续遵循各自许可证与声明，不由本项目的 MIT 许可证重新授权。项目版权与第三方边界见 [NOTICE](NOTICE)。如有项目相关问题，可[联系维护者](mailto:q2955161835@gmail.com)。
+**商业使用**　如果你计划用 Blocky 接收费项目、为企业运营业务流程或向客户提供付费智能体服务，请先[申请商业授权](mailto:q2955161835@gmail.com)。这项要求也适用于个人接单。许可证明确允许的用途除外，包括教育机构、公共研究机构等列明机构的使用。具体范围以许可证原文为准。
 
-本次许可更新面向当前源码。已发布的安装包和官网快照未随本次文档与许可更新重新构建或部署，使用这些产物时请同时查看其附带的版本说明与许可声明。
+**历史版本**　此前按 [MIT 许可发布的源码](https://github.com/q2955161835-debug/Blocky-AI/blob/4f559c526b007000642f0457b6371d1d58aace54/LICENSE) 仍保留其原有授权。请按具体提交或随附声明判断适用条款，尤其是版本号相同的安装包和官网快照。
+
+第三方软件、模型和资产继续遵循各自的许可证。
 
 Blockly、Tauri、React、Pi 相关依赖、Wry 补丁，以及知识、文档、音频和浏览器运行资产，分别保留其上游授权与来源记录。参见 [vendor/licenses](vendor/licenses/README.md)、[模型资产说明](vendor/models/README.md)、[音频资产说明](vendor/audio/README.md)和[官网 Blockly 许可证](官网/experience/LICENSE.blockly.txt)。发行打包会收集并检查第三方许可证。
 

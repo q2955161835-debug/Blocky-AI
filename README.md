@@ -21,6 +21,8 @@ English | [简体中文](README.zh-CN.md)
   </p>
 </div>
 
+**[Source available for noncommercial use](#license)** · [Request a commercial license](mailto:q2955161835@gmail.com)
+
 **Blocky Studio** is a desktop application for everyday creators, AI agent developers, and school education. It combines models, prompts, knowledge retrieval, memory, tool calls, control flow, and permissions into capability blocks that you can expand, inspect, and edit, making both an agent's structure and its execution visible.
 
 The creation canvas uses a **Scratch-style language of nested blocks**. Assemble blocks manually, or ask the natural-language builder to modify your project, then inspect its structure, undo changes, and follow execution traces on the canvas. The desktop interface and CLI share the same project format, compiler, runtime, and local storage so that people and coding agents can work together.
@@ -276,7 +278,7 @@ Before contributing code, read [AGENTS.md](AGENTS.md) and the relevant formal co
 - [View and submit pull requests](https://github.com/q2955161835-debug/Blocky-AI/pulls)
 - [Read the project execution rules](AGENTS.md)
 
-Redistribution and derivative use of Blocky's original code are governed by the [MIT License](LICENSE).
+When modifying or sharing original Blocky code, follow the [PolyForm Noncommercial License](LICENSE) and keep the required notices.
 
 <a id="faq"></a>
 ## FAQ
@@ -308,11 +310,13 @@ Full authoring and native builds currently target Windows x64. A macOS authoring
 <a id="license"></a>
 ## License and Third-Party Licenses
 
-Blocky's original software is licensed under the [MIT License](LICENSE), copyright © 2026 Blocky contributors. Commercial use, modification, redistribution, and sublicensing are permitted, subject to retaining the copyright and permission notices as required by the license. The software is provided 'as is', without warranty; see [LICENSE](LICENSE) for the full terms. See [NOTICE](NOTICE) for project and third-party attribution information. For project inquiries, [contact the maintainer](mailto:q2955161835@gmail.com).
+This revision makes Blocky's original software available under [PolyForm Noncommercial 1.0.0](LICENSE). You may use, modify, and share it for personal study, noncommercial research, and hobby projects. When distributing copies, include the license text or its URL and preserve the lines beginning with `Required Notice:` in [NOTICE](NOTICE).
 
-This license update applies to the current source code. Previously published installers and website snapshots have not been rebuilt or redeployed as part of this documentation and license update. When using those artifacts, also check their accompanying release notes and license notices.
+**Commercial use.** Before using Blocky for paid client work, internal business operations, or a paid agent service, [request a commercial license](mailto:q2955161835@gmail.com). This applies to freelancers as well as companies. The license expressly permits certain uses, including use by educational institutions, public research organizations, and other listed organizations. See the license for the full scope.
 
-Third-party materials remain subject to their respective licenses and are not relicensed by this project.
+**Earlier versions.** Permissions for [source previously released under MIT](https://github.com/q2955161835-debug/Blocky-AI/blob/4f559c526b007000642f0457b6371d1d58aace54/LICENSE) remain in effect. Check the specific commit or accompanying notices for installers and website snapshots, especially when versions share the same number.
+
+Third-party software, models, and assets retain their respective licenses.
 
 Blockly, Tauri, React, Pi-related dependencies, the Wry patch, and knowledge, document, audio, and browser runtime assets retain their upstream license and provenance records. See [vendor/licenses](vendor/licenses/README.md), [model asset notes](vendor/models/README.md), [audio asset notes](vendor/audio/README.md), and the [website's Blockly license](官网/experience/LICENSE.blockly.txt). Release packaging collects and checks third-party licenses.
 
